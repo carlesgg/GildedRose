@@ -1,0 +1,6 @@
+@GildedRose.Api_HostAddress = http://localhost:5148
+
+GET {{GildedRose.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
